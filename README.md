@@ -1,4 +1,6 @@
-# AGENT SKILLS THAT TEACH AGENTS TO TEACH
+# Awesome Agent Skills for Students
+
+## Agent skills that teach agents to teach
 
 ## THE BIG CHANGE: A STUDENT LAYER ON TOP
 
